@@ -1,0 +1,63 @@
+/* selector{
+    property: value;
+}; */
+
+h1{
+   color: red; 
+   position: relative;
+   background-color: aquamarine;
+   margin-bottom: 17px;
+   font-weight: 900;
+   text-decoration: underline;
+}
+
+/* #intro{
+    color: black;
+} */
+
+/* #ok{
+    color: blue;
+} */
+
+.intro{
+    color: rgb(88, 32, 218);
+    background-color: bisque;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 5px ;
+    padding: 7px;
+    border: 2px solid blue;
+    display: inline; 
+}
+
+/* @media media-type and (condition){
+    code;
+}   = then runs
+    */
+
+ @media screen and (min-width:500px) {
+        h2{
+            color:greenyellow
+        }
+    }
+
+/* Mobile View (Default) */
+#container {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    border: 5px solid;
+}
+
+/* Laptop/Desktop View (600px and up) */
+@media (width >= 600px) {
+    #container {
+        flex-direction: row; /* Align items horizontally */
+        justify-content: space-around;
+    }
+}
+
+h3{
+    color: red;
+}
